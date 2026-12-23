@@ -1,0 +1,40 @@
+# 乳业帝国 Empire of Dairy
+
+一款经营牛奶公司的模拟游戏。1900 年，外婆把关了门的乳品厂和一本账本留给了你，账本最后五页还空着。向岛上的牧场收奶，做成鲜奶、黄油、奶酪和炼乳，送到各座城镇，把五页一页一页写完。
+
+![标题页](images/title.png)
+
+## 下载试玩
+
+**[下载最新版本](https://github.com/philywu/EmpireOfDairy-Demo/releases/latest)**（64 位 Windows，约 39 MB，不用安装）
+
+1. 在下载页点 `EmpireOfDairy-…-Windows.zip`。不要点 "Source code"，那里面没有游戏。
+2. 把压缩包**全部解压**，再双击 `Empire of Dairy.exe`。
+3. 如果 Windows 提示"已保护你的电脑"，点"更多信息"，再点"仍要运行"。这是因为试玩版没有购买数字签名。
+4. 第一次玩，请选"新游戏"里的第 1 关，账房玛莎会一步一步教你。
+
+语言可以在标题页左下角切换（中文、English）。
+
+## 截图
+
+| | |
+|---|---|
+| ![选关](images/levels.png) | ![城镇和卡车](images/trucks.png) |
+| ![供需总览](images/supply.png) | |
+
+## 想听你的意见
+
+这是还在开发的试玩版。请到 [Issues](https://github.com/philywu/EmpireOfDairy-Demo/issues) 留言，或直接告诉我：
+
+1. 只看游戏里的指点，你能卖出第一批奶吗？卡在哪一步？
+2. 卖出第一批奶以后，你知道下一步该做什么吗？
+3. 赚钱是太快还是太慢？
+4. 你想继续玩下去吗？
+
+## English
+
+A management game about a dairy company in 1900: buy milk from farms, make dairy goods, and bring them to the towns. Download the zip from the [latest release](https://github.com/philywu/EmpireOfDairy-Demo/releases/latest), extract all of it, and run `Empire of Dairy.exe` (64-bit Windows). The game is not signed, so Windows may ask you to confirm: choose "More info", then "Run anyway". The language buttons are at the bottom left of the title page.
+
+---
+
+本仓库只用来下载试玩版，不含源代码。版权所有，保留所有权利。游戏内的中文字体为 Noto Sans SC，按 SIL Open Font License 1.1 使用。
