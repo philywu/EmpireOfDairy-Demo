@@ -11,15 +11,18 @@
 1. 在下载页点 `EmpireOfDairy-…-Windows.zip`。不要点 "Source code"，那里面没有游戏。
 2. 把压缩包**全部解压**，再双击 `Empire of Dairy.exe`。
 3. 如果 Windows 提示"已保护你的电脑"，点"更多信息"，再点"仍要运行"。这是因为试玩版没有购买数字签名。
-4. 第一次玩，请选"新游戏"里的第 1 关，账房玛莎会一步一步教你。
+4. 第一次玩，请选"战役模式"里的第 1 关，账房玛莎会一步一步教你。写完账本第 3 页，第 2 关就会解锁。
 
 语言可以在标题页左下角切换（中文、English）。
+
+游戏里大多用图标。看不懂时，把鼠标停在图标上会显示说明，也可以在设置里打开"图标旁显示文字"。
 
 ## 截图
 
 | | |
 |---|---|
-| ![选关](images/levels.png) | ![城镇和卡车](images/trucks.png) |
+| ![选关](images/levels.png) | ![玛莎的指点](images/martha.png) |
+| ![城镇和杂货店](images/town.png) | ![牧场](images/farm.png) |
 | ![供需总览](images/supply.png) | |
 
 ## 想听你的意见
@@ -28,12 +31,13 @@
 
 1. 只看游戏里的指点，你能卖出第一批奶吗？卡在哪一步？
 2. 卖出第一批奶以后，你知道下一步该做什么吗？
-3. 赚钱是太快还是太慢？
-4. 你想继续玩下去吗？
+3. 哪些图标你看不懂？
+4. 赚钱是太快还是太慢？
+5. 你想继续玩下去吗？
 
 ## English
 
-A management game about a dairy company in 1900: buy milk from farms, make dairy goods, and bring them to the towns. Download the zip from the [latest release](https://github.com/philywu/EmpireOfDairy-Demo/releases/latest), extract all of it, and run `Empire of Dairy.exe` (64-bit Windows). The game is not signed, so Windows may ask you to confirm: choose "More info", then "Run anyway". The language buttons are at the bottom left of the title page.
+A management game about a dairy company in 1900: buy milk from farms, make dairy goods, and bring them to the towns. Download the zip from the [latest release](https://github.com/philywu/EmpireOfDairy-Demo/releases/latest), extract all of it, and run `Empire of Dairy.exe` (64-bit Windows). The game is not signed, so Windows may ask you to confirm: choose "More info", then "Run anyway". The language buttons are at the bottom left of the title page. New players should start with level 1 of the campaign. Point at any picture in the game to read what it means.
 
 ---
 
