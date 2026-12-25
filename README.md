@@ -26,6 +26,8 @@
 | 滚轮 | 缩放 |
 | 左右键一起按住拖，或按住中键拖 | 移动地图，修路时也可以 |
 
+**时间：** 画面上方的 ½、1、2、4、8 是倍速，也可以按数字键 1 到 5。空格键暂停。第一次玩建议用 1，等货或等季节时再调快。
+
 建筑头顶的图标显示它的情况：绿圈正常，黄圈等你处理，红圈出了问题。按 I 键可以隐藏或显示图标。
 
 游戏里大多用图标。看不懂时，把鼠标停在图标上会显示说明，也可以在设置里打开"图标旁显示文字"。
@@ -47,13 +49,14 @@
 2. 卖出第一批奶以后，你知道下一步该做什么吗？
 3. 哪些图标你看不懂？
 4. 赚钱是太快还是太慢？
-5. 新的鼠标操作顺手吗？建筑头顶的图标会不会太多？
-6. 游戏流畅吗？如果卡，请告诉我你的电脑型号。
-7. 你想继续玩下去吗？
+5. 时间和卡车的快慢合适吗？你平时用哪一档倍速？
+6. 鼠标操作顺手吗？建筑头顶的图标会不会太多？
+7. 游戏流畅吗？如果卡，请告诉我你的电脑型号。
+8. 你想继续玩下去吗？
 
 ## English
 
-A management game about a dairy company in 1900: buy milk from farms, make dairy goods, and bring them to the towns. Download the zip from the [latest release](https://github.com/philywu/EmpireOfDairy-Demo/releases/latest), extract all of it, and run `Empire of Dairy.exe` (64-bit Windows). The game is not signed, so Windows may ask you to confirm: choose "More info", then "Run anyway". The language buttons are at the bottom left of the title page. New players should start with level 1 of the campaign. Point at any picture in the game to read what it means. Drag with the left button to move the map, drag with the right button to turn it, and scroll to zoom.
+A management game about a dairy company in 1900: buy milk from farms, make dairy goods, and bring them to the towns. Download the zip from the [latest release](https://github.com/philywu/EmpireOfDairy-Demo/releases/latest), extract all of it, and run `Empire of Dairy.exe` (64-bit Windows). The game is not signed, so Windows may ask you to confirm: choose "More info", then "Run anyway". The language buttons are at the bottom left of the title page. New players should start with level 1 of the campaign. Point at any picture in the game to read what it means. Drag with the left button to move the map, drag with the right button to turn it, and scroll to zoom. The buttons ½, 1, 2, 4 and 8 at the top set the speed of time, and the space bar stops it.
 
 ---
 
