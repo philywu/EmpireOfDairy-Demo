@@ -15,6 +15,19 @@
 
 语言可以在标题页左下角切换（中文、English）。
 
+## 鼠标操作
+
+| 操作 | 作用 |
+|---|---|
+| 左键点一下 | 选取或建造 |
+| 按住左键拖 | 移动地图；拿着修路工具时是修路 |
+| 按住右键拖 | 旋转和俯仰 |
+| 右键点一下 | 放下手里的工具 |
+| 滚轮 | 缩放 |
+| 左右键一起按住拖，或按住中键拖 | 移动地图，修路时也可以 |
+
+建筑头顶的图标显示它的情况：绿圈正常，黄圈等你处理，红圈出了问题。按 I 键可以隐藏或显示图标。
+
 游戏里大多用图标。看不懂时，把鼠标停在图标上会显示说明，也可以在设置里打开"图标旁显示文字"。
 
 ## 截图
@@ -23,7 +36,8 @@
 |---|---|
 | ![选关](images/levels.png) | ![玛莎的指点](images/martha.png) |
 | ![城镇和杂货店](images/town.png) | ![牧场](images/farm.png) |
-| ![供需总览](images/supply.png) | |
+| ![工厂](images/factory.png) | ![港口](images/port.png) |
+| ![看全岛](images/island.png) | ![供需总览](images/supply.png) |
 
 ## 想听你的意见
 
@@ -33,11 +47,13 @@
 2. 卖出第一批奶以后，你知道下一步该做什么吗？
 3. 哪些图标你看不懂？
 4. 赚钱是太快还是太慢？
-5. 你想继续玩下去吗？
+5. 新的鼠标操作顺手吗？建筑头顶的图标会不会太多？
+6. 游戏流畅吗？如果卡，请告诉我你的电脑型号。
+7. 你想继续玩下去吗？
 
 ## English
 
-A management game about a dairy company in 1900: buy milk from farms, make dairy goods, and bring them to the towns. Download the zip from the [latest release](https://github.com/philywu/EmpireOfDairy-Demo/releases/latest), extract all of it, and run `Empire of Dairy.exe` (64-bit Windows). The game is not signed, so Windows may ask you to confirm: choose "More info", then "Run anyway". The language buttons are at the bottom left of the title page. New players should start with level 1 of the campaign. Point at any picture in the game to read what it means.
+A management game about a dairy company in 1900: buy milk from farms, make dairy goods, and bring them to the towns. Download the zip from the [latest release](https://github.com/philywu/EmpireOfDairy-Demo/releases/latest), extract all of it, and run `Empire of Dairy.exe` (64-bit Windows). The game is not signed, so Windows may ask you to confirm: choose "More info", then "Run anyway". The language buttons are at the bottom left of the title page. New players should start with level 1 of the campaign. Point at any picture in the game to read what it means. Drag with the left button to move the map, drag with the right button to turn it, and scroll to zoom.
 
 ---
 
