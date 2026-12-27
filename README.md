@@ -51,7 +51,9 @@
 
 ## 想听你的意见
 
-这是还在开发的试玩版。请到 [Issues](https://github.com/philywu/EmpireOfDairy-Demo/issues) 留言，或直接告诉我：
+这是还在开发的试玩版。**玩过以后，请点主菜单里的"试玩小结"，再点"复制文字"**，贴到 [Issues](https://github.com/philywu/EmpireOfDairy-Demo/issues) 里，或直接发给我。里面只有游戏的经过，没有你和电脑的信息；游戏不会自己发送任何东西。
+
+也想听你说说：
 
 1. 只看游戏里的指点，你能卖出第一批奶吗？卡在哪一步？
 2. 卖出第一批奶以后，你知道下一步该做什么吗？
@@ -65,7 +67,7 @@
 
 ## English
 
-A management game about a dairy company in 1900: buy milk from farms, make dairy goods, and bring them to the towns. Download the zip from the [latest release](https://github.com/philywu/EmpireOfDairy-Demo/releases/latest), extract all of it, and run `Empire of Dairy.exe` (64-bit Windows). The game is not signed, so Windows may ask you to confirm: choose "More info", then "Run anyway". The language buttons are at the bottom left of the title page. New players should start with level 1 of the campaign; chapter 1 has seven levels, and winning one opens the next. Point at any picture in the game to read what it means. Drag with the left button to move the map, drag with the right button to turn it, and scroll to zoom. The buttons ½, 1, 2, 4 and 8 at the top set the speed of time, and the space bar stops it. Press I to take the roofs off and see the goods inside. Music and sounds have separate volumes in the settings.
+A management game about a dairy company in 1900: buy milk from farms, make dairy goods, and bring them to the towns. Download the zip from the [latest release](https://github.com/philywu/EmpireOfDairy-Demo/releases/latest), extract all of it, and run `Empire of Dairy.exe` (64-bit Windows). The game is not signed, so Windows may ask you to confirm: choose "More info", then "Run anyway". The language buttons are at the bottom left of the title page. New players should start with level 1 of the campaign; chapter 1 has seven levels, and winning one opens the next. Point at any picture in the game to read what it means. Drag with the left button to move the map, drag with the right button to turn it, and scroll to zoom. The buttons ½, 1, 2, 4 and 8 at the top set the speed of time, and the space bar stops it. Press I to take the roofs off and see the goods inside. Music and sounds have separate volumes in the settings. When you have played, please open "Playtest summary" in the main menu, copy the text and send it to me, or paste it into an [issue](https://github.com/philywu/EmpireOfDairy-Demo/issues). The game never sends anything by itself.
 
 ---
 
