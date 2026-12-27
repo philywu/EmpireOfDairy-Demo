@@ -6,12 +6,12 @@
 
 ## 下载试玩
 
-**[下载最新版本](https://github.com/philywu/EmpireOfDairy-Demo/releases/latest)**（64 位 Windows，约 50 MB，不用安装）
+**[下载最新版本](https://github.com/philywu/EmpireOfDairy-Demo/releases/latest)**（64 位 Windows，约 53 MB，不用安装）
 
 1. 在下载页点 `EmpireOfDairy-…-Windows.zip`。不要点 "Source code"，那里面没有游戏。
 2. 把压缩包**全部解压**，再双击 `Empire of Dairy.exe`。
 3. 如果 Windows 提示"已保护你的电脑"，点"更多信息"，再点"仍要运行"。这是因为试玩版没有购买数字签名。
-4. 第一次玩，请选"战役模式"里的第 1 关，账房玛莎会一步一步教你。写完账本第 3 页，第 2 关就会解锁。
+4. 第一次玩，请选"战役模式"里的第 1 关，账房玛莎会一步一步教你。写完账本第 3 页，第 2 关就会解锁；以后每通过一关，解锁下一关。第一章一共七关。
 
 语言可以在标题页左下角切换（中文、English）。
 
@@ -30,7 +30,7 @@
 
 建筑头顶的图标显示它的情况：绿圈正常，黄圈等你处理，红圈出了问题。按 I 键（或点左下角的建筑按钮）在三种样子之间切换：显示图标、**打开屋顶看里面的货**、都不显示。打开屋顶以后，把鼠标停在建筑上会显示准确的数量。
 
-**声音：** 游戏有音乐和音效，音量在设置里分开调，也可以选曲子或关掉。点一下牧场、工厂、商店、港口、民居或车，会听到那里的声音。
+**声音：** 游戏有音乐和音效，音量在设置里分开调，也可以选曲子或关掉。点一下牧场、工厂、商店、港口、民居或车，会听到那里的声音；镜头拉近，能听到海浪、鸟叫和工厂干活的声音。
 
 游戏里大多用图标。看不懂时，把鼠标停在图标上会显示说明，也可以在设置里打开"图标旁显示文字"。
 
@@ -47,7 +47,7 @@
 | ![工厂](images/factory.png) | ![打开屋顶的工厂](images/roofs-factory.png) |
 | ![打开屋顶的杂货店](images/roofs-shop.png) | ![晚上](images/night.png) |
 | ![港口](images/port.png) | ![供需总览](images/supply.png) |
-| ![看全岛](images/island.png) | |
+| ![看全岛](images/island.png) | ![镇上的房子](images/houses.png) |
 
 ## 想听你的意见
 
@@ -56,7 +56,7 @@
 1. 只看游戏里的指点，你能卖出第一批奶吗？卡在哪一步？
 2. 卖出第一批奶以后，你知道下一步该做什么吗？
 3. 哪些图标你看不懂？
-4. 赚钱是太快还是太慢？
+4. 你玩到第几关？哪一关卡住了，或者太容易？赚钱是太快还是太慢？
 5. 打开屋顶以后，你能看出哪家工厂缺料、哪家商店卖光了吗？
 6. 鼠标操作顺手吗？建筑头顶的图标会不会太多？
 7. 音乐听久了会烦吗？哪个声音太响，或者听不出是什么？
@@ -65,7 +65,7 @@
 
 ## English
 
-A management game about a dairy company in 1900: buy milk from farms, make dairy goods, and bring them to the towns. Download the zip from the [latest release](https://github.com/philywu/EmpireOfDairy-Demo/releases/latest), extract all of it, and run `Empire of Dairy.exe` (64-bit Windows). The game is not signed, so Windows may ask you to confirm: choose "More info", then "Run anyway". The language buttons are at the bottom left of the title page. New players should start with level 1 of the campaign. Point at any picture in the game to read what it means. Drag with the left button to move the map, drag with the right button to turn it, and scroll to zoom. The buttons ½, 1, 2, 4 and 8 at the top set the speed of time, and the space bar stops it. Press I to take the roofs off and see the goods inside. Music and sounds have separate volumes in the settings.
+A management game about a dairy company in 1900: buy milk from farms, make dairy goods, and bring them to the towns. Download the zip from the [latest release](https://github.com/philywu/EmpireOfDairy-Demo/releases/latest), extract all of it, and run `Empire of Dairy.exe` (64-bit Windows). The game is not signed, so Windows may ask you to confirm: choose "More info", then "Run anyway". The language buttons are at the bottom left of the title page. New players should start with level 1 of the campaign; chapter 1 has seven levels, and winning one opens the next. Point at any picture in the game to read what it means. Drag with the left button to move the map, drag with the right button to turn it, and scroll to zoom. The buttons ½, 1, 2, 4 and 8 at the top set the speed of time, and the space bar stops it. Press I to take the roofs off and see the goods inside. Music and sounds have separate volumes in the settings.
 
 ---
 
